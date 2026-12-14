@@ -169,5 +169,5 @@
         <?php endforeach; ?>
         </ul>
     </main>
-</body>
+</body>  
 </html>
